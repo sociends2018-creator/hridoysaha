@@ -1,0 +1,58 @@
+[
+    {
+        "name": "বিল্ডিং প্ল্যান",
+        "icon": "https://img.icons8.com/?size=100&id=l1Rfehe4cmsJ&format=png&color=FFFFFF"
+    },
+    {
+        "name": "আর্কিটেকচারাল ড্রইং",
+        "icon": "https://img.icons8.com/?size=100&id=19335&format=png&color=FFFFFF"
+    },
+    {
+        "name": "স্ট্রাকচারাল ডিজাইন",
+        "icon": "https://img.icons8.com/?size=100&id=55603&format=png&color=FFFFFF"
+    },
+    {
+        "name": "ইলেকট্রিকাল ড্রয়িং",
+        "icon": "https://img.icons8.com/?size=100&id=56736&format=png&color=FFFFFF"
+    },
+    {
+        "name": "প্লাম্বিং ড্রয়িং",
+        "icon": "https://img.icons8.com/?size=100&id=56741&format=png&color=FFFFFF"
+    },
+    {
+        "name": "ইন্টেরিয়র ডিজাইন",
+        "icon": "https://img.icons8.com/?size=100&id=aZCGIoaDrRso&format=png&color=FFFFFF"
+    },
+    {
+        "name": "এক্সটেরিয়র ডিজাইন",
+        "icon": "https://img.icons8.com/?size=100&id=4823&format=png&color=FFFFFF"
+    },
+    {
+        "name": "থ্রিডি বিল্ডিং ডিজাইন",
+        "icon": "https://img.icons8.com/?size=100&id=49339&format=png&color=FFFFFF"
+    },
+    {
+        "name": "এস্টিমেট & কাস্টিং",
+        "icon": "https://img.icons8.com/?size=100&id=ULasR2sDgWTa&format=png&color=FFFFFF"
+    },
+    {
+        "name": "এপ্রুভাল প্ল্যান(ব্লুপ্রিন্ট)",
+        "icon": "https://img.icons8.com/?size=100&id=23879&format=png&color=FFFFFF"
+    },
+    {
+        "name": "মাটি পরীক্ষা",
+        "icon": "https://img.icons8.com/?size=100&id=xMc8jgZMX7FZ&format=png&color=FFFFFF"
+    },
+    {
+        "name": "ডিজিটাল সার্ভে",
+        "icon": "https://img.icons8.com/?size=100&id=5q0cDFAizrLw&format=png&color=FFFFFF"
+    },
+    {
+        "name": "পাইলিং ",
+        "icon": "https://img.icons8.com/?size=100&id=2QIIzUsEyw4V&format=png&color=FFFFFF"
+    },
+    {
+        "name": "সাইট সুপারভিশন",
+        "icon": "https://img.icons8.com/?size=100&id=mUr4vV4qTWcS&format=png&color=FFFFFF"
+    }
+]
